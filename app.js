@@ -1,6 +1,7 @@
 
 import path from "path"
 import express from "express"
+import { indexRouter } from "./routes/indexRouter.js";
 
 const PORT = 3000;
 const app = express();
