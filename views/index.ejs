@@ -3,13 +3,13 @@
         <title>Homepage</title>
     </head>
     <body>
-        <h1> <%- title %></h1>
-        <%- messages.foreach((message) => { %>
+        <h1> <%= title %></h1>
+        <% messages.forEach((message) => { %>
             <div>
-                <h4><%- message.user %></h4>
-                <h3> <%- message.text %></h3>
-                <p> <%- message.added %></p>
-            </div>
-        <%- }) %>     
+                <h4><%= message.user %></h4>
+                <h3> <%= message.text %></h3>
+                <p> <%= message.added %></p>
+            </div> <br>
+        <% }) %>     
     </body>
 </html>

@@ -6,7 +6,7 @@ const PORT = 3000;
 const app = express();
 
 app.set("views", path.join(import.meta.dirname, "./views"))
-app.set("view enging", "ejs");
+app.set("view engine", "ejs");
 
 app.use("/", indexRouter)
 
