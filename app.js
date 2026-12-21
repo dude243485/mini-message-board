@@ -8,6 +8,7 @@ const app = express();
 app.set("views", path.join(import.meta.dirname, "./views"))
 app.set("view engine", "ejs");
 
+app.use(express.json());
 app.use("/", indexRouter)
 
 app.listen(PORT, (err) => {

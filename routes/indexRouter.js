@@ -16,11 +16,15 @@ const messages = [
 ];
 
 indexRouter.get("/", (req, res) => {
-    res.render("index", { title : "Mini Messageboard",  messages })
+    res.render("index", { title: "Mini Messageboard", messages })
 })
 
 indexRouter.get("/new", (req, res) => {
     res.render("form")
+})
+
+indexRouter.post("/new", (req, res) => {
+    res.send(req.body);
 })
 
 export { indexRouter };
