@@ -24,7 +24,12 @@ indexRouter.get("/new", (req, res) => {
 })
 
 indexRouter.post("/new", (req, res) => {
-    res.send(req.body);
+    messages.push({
+        text: req.body.messageText,
+        user: req.body.messageUser,
+        added: new Date()
+    })
+    res.redirect("/")
 })
 
 export { indexRouter };
