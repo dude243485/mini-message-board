@@ -1,4 +1,3 @@
-
 import path from "path"
 import express from "express"
 import { indexRouter } from "./routes/indexRouter.js";
@@ -6,7 +5,10 @@ import { indexRouter } from "./routes/indexRouter.js";
 const PORT = 3000;
 const app = express();
 
+app.set("views", path.join(import.meta.dirname, "./views"))
+app.set("view enging", "ejs");
 
+app.use("/", indexRouter)
 
 app.listen(PORT, (err) => {
     if (err) throw err;
